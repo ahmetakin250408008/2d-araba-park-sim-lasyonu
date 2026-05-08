@@ -1,0 +1,18 @@
+2D ARABA PARK ETME SİMÜLASYONU - GEREKSİNİM ANALİZİ DOKÜMANI
+
+1. PROJE ÖZETİ
+Bu proje, kullanıcının 2 boyutlu bir düzlemde bir aracı yön tuşlarıyla kontrol ederek belirlenen park alanına başarıyla park etmesini amaçlayan bir simülasyon yazılımıdır. Proje, Nesne Yönelimli Programlama (OOP) prensiplerine uygun olarak modüler bir yapıda geliştirilmiştir.
+
+2. FONKSİYONEL GEREKSİNİMLER (Sistemin yapması gerekenler)
+- Sistem, kullanıcıya ana bir oyun penceresi (800x600 piksel) sunmalıdır.
+- Sistem, aracı ekranda çizmeli ve kullanıcının klavye yön tuşları (Yukarı, Aşağı, Sağ, Sol) ile aracı hareket ettirmesine olanak tanımalıdır.
+- Sistem, oyun alanına sabit engeller (duvarlar) ve bir hedef park alanı yerleştirmelidir.
+- Sistem, aracın ekran sınırlarından çıkmasını ve engellerin içinden geçmesini (collision detection) engellemelidir.
+- Sistem, araç park alanına başarıyla girdiğinde kullanıcıya görsel bir geri bildirim vermelidir (Park alanının renginin yeşilden sarıya dönmesi).
+
+3. FONKSİYONEL OLMAYAN GEREKSİNİMLER (Kalite ve Kısıtlar)
+- Proje, Python programlama dili ve Pygame kütüphanesi kullanılarak geliştirilmelidir.
+- Kod mimarisi "Encapsulation, Inheritance ve Polymorphism" gibi OOP standartlarını içermelidir (Arac, OyuncuArabasi, ParkAlani, Engel sınıfları).
+- Proje dizini belirli bir klasör yapısında (src, assets, docs vb.) modüler olarak ayrıştırılmalıdır.
+- Hata yönetimi (Try-Catch) yapısı içermeli ve çökme durumlarında bilgi vermelidir.
+- Sürüm kontrol sistemi olarak Git kullanılmalıdır.

@@ -1,0 +1,7 @@
+PROJE KLASÖR YAPISI (Görsel 1 Uyumluluğu)
+ArabaParkSimulasyonu/
+├── assets/             # Görsel ve ses dosyaları (araba.png, zemin.png)
+├── docs/               # UML Diyagramları ve Analiz Dokümanları
+├── src/                # Kaynak kodlar (main.py, models.py)
+├── .gitignore          # Git dışı dosyalar
+└── README.md           # Proje tanıtım dosyası
